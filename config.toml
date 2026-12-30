@@ -162,19 +162,18 @@ enabled = false
 
 [screensaver]
 enabled = true
-idle_minutes = 15        # 1 à 240
+idle_minutes = 30        # 1 à 240
 while_busy = false      # true = démarre même si un pane exécute une commande]
 
 [appearance.sidebar]
 enabled = false
 
 [appearance]
-nvim_navigation = true   # navigation Neovim (PR #318)
+nvim_navigation = true   
 zoom_borderless = false
 zoom_size = 95
 window_title_format = "{title}"
 calm = false
-background = "off"
 
 [agents]
 enabled = true
